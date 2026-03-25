@@ -1,0 +1,14 @@
+D:\code\test code\TestNeo\TestNeo\bin\Debug\net8.0\TestNeo.exe
+D:\code\test code\TestNeo\TestNeo\bin\Debug\net8.0\TestNeo.deps.json
+D:\code\test code\TestNeo\TestNeo\bin\Debug\net8.0\TestNeo.runtimeconfig.json
+D:\code\test code\TestNeo\TestNeo\bin\Debug\net8.0\TestNeo.dll
+D:\code\test code\TestNeo\TestNeo\bin\Debug\net8.0\TestNeo.pdb
+D:\code\test code\TestNeo\TestNeo\obj\Debug\net8.0\TestNeo.GeneratedMSBuildEditorConfig.editorconfig
+D:\code\test code\TestNeo\TestNeo\obj\Debug\net8.0\TestNeo.AssemblyInfoInputs.cache
+D:\code\test code\TestNeo\TestNeo\obj\Debug\net8.0\TestNeo.AssemblyInfo.cs
+D:\code\test code\TestNeo\TestNeo\obj\Debug\net8.0\TestNeo.csproj.CoreCompileInputs.cache
+D:\code\test code\TestNeo\TestNeo\obj\Debug\net8.0\TestNeo.dll
+D:\code\test code\TestNeo\TestNeo\obj\Debug\net8.0\refint\TestNeo.dll
+D:\code\test code\TestNeo\TestNeo\obj\Debug\net8.0\TestNeo.pdb
+D:\code\test code\TestNeo\TestNeo\obj\Debug\net8.0\TestNeo.genruntimeconfig.cache
+D:\code\test code\TestNeo\TestNeo\obj\Debug\net8.0\ref\TestNeo.dll

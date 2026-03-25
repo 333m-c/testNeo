@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\code\\test code\\TestNeo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A51AEBC3-56A4-415D-9ED0-4CE93D7B96F4}|TestNeo\\TestNeo.csproj|d:\\code\\test code\\testneo\\testneo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A51AEBC3-56A4-415D-9ED0-4CE93D7B96F4}|TestNeo\\TestNeo.csproj|solutionrelative:testneo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\code\\test code\\TestNeo\\TestNeo\\Program.cs",
+              "RelativeDocumentMoniker": "TestNeo\\Program.cs",
+              "ToolTip": "D:\\code\\test code\\TestNeo\\TestNeo\\Program.cs",
+              "RelativeToolTip": "TestNeo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:36:13.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
